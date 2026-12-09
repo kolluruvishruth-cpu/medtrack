@@ -10,3 +10,6 @@
 
 .calendar-preview-hint{padding:0 18px;margin:0 0 14px;font-size:.875rem}.calendar-day-detail{scroll-margin-top:90px}.calendar-day-detail .manage-row{flex-wrap:wrap}.calendar-day-detail .grow{min-width:120px}.day[aria-pressed=true]{outline:2px solid var(--teal);outline-offset:-2px}
 
+
+.weekly-timetable{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.weekly-timetable-day{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--surface2)}.weekly-timetable-day ul{list-style:none;padding:0;margin:12px 0}.weekly-timetable-day li{display:flex;flex-direction:column;gap:3px;padding:10px 0;border-bottom:1px solid var(--line)}.weekly-timetable-day li span{font-size:.875rem}.weekly-timetable-day li strong{font-size:.875rem}
+
